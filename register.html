@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Create account | Lost & Found 2.0{% endblock %}
+{% block content %}
+<div class="form-wrap"><div class="form-intro"><span class="eyebrow">JOIN THE COMMUNITY</span><h1>Create your account</h1><p>Set up your account to register belongings and receive found-item messages.</p></div>
+<form class="form-card" method="POST">
+  <label>Full name<input name="name" type="text" placeholder="Enter your name" required></label>
+  <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+  <label>Password<input name="password" type="password" minlength="6" placeholder="At least 6 characters" required></label>
+  <button class="button primary full" type="submit">Create account</button>
+  <p class="form-bottom">Already registered? <a href="{{ url_for('login') }}">Log in</a></p>
+</form></div>
+{% endblock %}

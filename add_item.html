@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Register an item | Lost & Found 2.0{% endblock %}
+{% block content %}
+<div class="form-wrap"><div class="form-intro"><span class="eyebrow">PROTECT YOUR BELONGINGS</span><h1>Register a new item</h1><p>Add the details below. A unique QR code will be created automatically.</p></div>
+<form class="form-card" method="POST">
+  <label>Item name<input name="name" type="text" placeholder="e.g. Blue water bottle" required></label>
+  <label>Category<select name="category" required><option value="">Choose a category</option><option>Bag</option><option>Electronics</option><option>Keys</option><option>Wallet</option><option>Clothing</option><option>Books & stationery</option><option>Water bottle</option><option>Other</option></select></label>
+  <label>Description <span class="optional">(optional)</span><textarea name="description" rows="3" maxlength="300" placeholder="Add a detail that may help identify this item"></textarea></label>
+  <button class="button primary full" type="submit">Register item & create QR</button>
+</form></div>
+{% endblock %}

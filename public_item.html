@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Found an item? | Lost & Found 2.0{% endblock %}
+{% block content %}
+<div class="public-wrap"><div class="public-icon">📦</div><span class="eyebrow">LOST & FOUND 2.0</span><h1>Have you found this item?</h1><div class="public-item"><span class="public-label">REGISTERED ITEM</span><h2>{{ item.name }}</h2><p>{{ item.category }}</p>{% if item.description %}<p class="description">{{ item.description }}</p>{% endif %}</div>
+<p class="public-note">Thank you for helping return this belonging. Leave a message below. The owner's private email address and phone number are not displayed on this page.</p>
+<form class="form-card public-form" method="POST" action="{{ url_for('report_found', token=item.token) }}">
+<label>Your name<input name="finder_name" type="text" placeholder="Enter your name" required></label>
+<label>Where did you find it? <span class="optional">(optional)</span><input name="found_location" type="text" placeholder="e.g. College library"></label>
+<label>Message to the owner<textarea name="message" rows="4" maxlength="500" placeholder="I found this item. Please tell me how we can arrange its safe return." required></textarea></label>
+<button class="button primary full" type="submit">Notify the owner</button>
+</form><p class="safety-note">Safety tip: Meet in a public place and verify ownership before handing over an item. Do not share passwords or one-time codes.</p>
+</div>
+{% endblock %}

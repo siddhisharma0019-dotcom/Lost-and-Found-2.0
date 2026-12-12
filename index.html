@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Lost & Found 2.0 | Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">A smarter way to return lost belongings</span>
+    <h1>Lost something?<br><span>Let it find its way home.</span></h1>
+    <p>Register your everyday belongings, attach a unique QR code, and make it easier for a finder to contact you without seeing your private contact details.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="{{ url_for('register') }}">Create free account</a>
+      <a class="button secondary" href="{{ url_for('login') }}">I already have an account</a>
+    </div>
+    <div class="trust-line">✓ Simple to use &nbsp; ✓ QR-based identification &nbsp; ✓ Privacy-conscious</div>
+  </div>
+  <div class="hero-art">
+    <div class="art-card card-one"><span class="emoji">🎒</span><b>Backpack</b><small>Registered</small></div>
+    <div class="qr-art">
+      <div class="qr-grid">▦</div><b>SCAN TO<br>RETURN</b>
+    </div>
+    <div class="art-card card-two"><span class="emoji">🔑</span><b>Keys</b><small>Ready to find</small></div>
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+  </div>
+</section>
+<section class="section">
+  <div class="section-heading"><span class="eyebrow">HOW IT WORKS</span><h2>Three simple steps</h2><p>Make returning a lost item easier for everyone.</p></div>
+  <div class="steps">
+    <article class="step"><div class="step-number">01</div><div class="step-icon">📝</div><h3>Register an item</h3><p>Add your belonging to your account with a name, category and short description.</p></article>
+    <article class="step"><div class="step-number">02</div><div class="step-icon">▦</div><h3>Attach its QR code</h3><p>Download the unique QR code and attach it to your item as a label or tag.</p></article>
+    <article class="step"><div class="step-number">03</div><div class="step-icon">💬</div><h3>Get notified</h3><p>A finder scans the code and leaves a message that appears in your dashboard.</p></article>
+  </div>
+</section>
+<section class="cta"><div><span class="eyebrow">BE PART OF THE SOLUTION</span><h2>A small scan can make someone's day.</h2><p>Start registering your belongings today.</p></div><a class="button light" href="{{ url_for('register') }}">Get started →</a></section>
+{% endblock %}
